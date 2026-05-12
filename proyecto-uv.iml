@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="GENERAL_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/ejemplo.com/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/ejemplo.com/vendor/myclabs/php-enum" />
+      <excludeFolder url="file://$MODULE_DIR$/ejemplo.com/vendor/php-mqtt/client" />
+      <excludeFolder url="file://$MODULE_DIR$/ejemplo.com/vendor/psr/log" />
+    </content>
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
