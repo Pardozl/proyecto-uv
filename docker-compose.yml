@@ -1,11 +1,17 @@
-version: '3.8'
 services:
   mosquitto:
     image: eclipse-mosquitto:2
     container_name: mosquitto
     ports:
-      - "1883:1883"    # MQTT TCP
-      - "8083:8083"    # MQTT WebSocket (para el dashboard)
+      - "1883:1883"    # MQTT TCP  → ESP32
+      - "8083:8083"    # MQTT WebSocket → Dashboard
     volumes:
-      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
     restart: unless-stopped
+
+volumes:
+  mosquitto_data:
+  mosquitto_log:
+ 

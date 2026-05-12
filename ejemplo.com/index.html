@@ -435,9 +435,8 @@
     // ═══════════════════════════════════════════════════════
     // CONFIGURACIÓN
     // ═══════════════════════════════════════════════════════
-    const HOST       = window.location.hostname;
-    const API_BASE = `http://localhost/proyecto-uv/ejemplo.com/api.php`;
-    const MQTT_WS    = `ws://${HOST}:8083/mqtt`;
+    const API_BASE = 'https://TU-APP.railway.app/api.php';
+    const MQTT_WS  = 'wss://TU-BROKER.railway.app/mqtt';
     const MQTT_TOPIC = "sensor/bme280";
     const MAX_PTS    = 60;
 

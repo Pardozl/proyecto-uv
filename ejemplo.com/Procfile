@@ -1,0 +1,2 @@
+web: php -S 0.0.0.0:$PORT -t /app/ejemplo.com
+worker: php /app/ejemplo.com/mqtt_listener.php
